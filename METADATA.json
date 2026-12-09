@@ -18,7 +18,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v2.1"
+    "label_taxonomy_version": "road_damage_v2.2"
   },
   "imaging_setup": {
     "camera": "Vehicle-mounted automatic data collection system",
@@ -51,7 +51,10 @@
           "description": "Alligator crack",
           "color": "#CC0000",
           "canonical_name": "crack.alligator",
-          "instances": 627
+          "instances": 627,
+          "source_values": [
+            "alligator"
+          ]
         },
         {
           "id": 2,
@@ -59,7 +62,10 @@
           "description": "Longitudinal crack",
           "color": "#FF7F0E",
           "canonical_name": "crack.longitudinal",
-          "instances": 601
+          "instances": 601,
+          "source_values": [
+            "longitudinal"
+          ]
         },
         {
           "id": 3,
@@ -67,7 +73,11 @@
           "description": "Transverse crack",
           "color": "#1F77B4",
           "canonical_name": "crack.transverse",
-          "instances": 1093
+          "instances": 1093,
+          "source_values": [
+            "transverse",
+            "transeverse"
+          ]
         },
         {
           "id": 4,
@@ -75,9 +85,16 @@
           "description": "Sealed crack",
           "color": "#2CA02C",
           "canonical_name": "crack.sealed",
-          "instances": 426
+          "instances": 426,
+          "source_values": [
+            "sealed"
+          ]
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "label_name",
+        "note": "Each object is labelled by a class name in the source XML files; source_values lists the exact names used, including the misspelling transeverse."
+      }
     }
   ],
   "statistics": {
@@ -184,7 +201,7 @@
     "year": 2019
   },
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "crack.alligator",
@@ -197,16 +214,15 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "alligator",
-          "Alligator crack",
-          "Aligator Crack"
+          "Alligator Crack",
+          "alligator"
         ],
         "source_labels": [
           "alligator"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Interconnected cracks forming small polygonal pieces like alligator skin, usually from fatigue under repeated wheel loads."
       },
@@ -221,44 +237,43 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "longitudinal",
-          "Longitudinal crack",
-          "Lane Longitudinal Crack"
+          "Longitudinal Crack",
+          "longitudinal"
         ],
         "source_labels": [
           "longitudinal"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Crack running roughly parallel to the road centreline."
       },
       {
         "canonical_name": "crack.sealed",
         "display_name": "Sealed Crack",
-        "damage_family": "crack",
+        "damage_family": "crack_sealing",
         "damage_subtype": "sealed",
-        "role": "damage_target",
-        "semantic_role": "damage",
-        "training_role": "target",
-        "status": "provisional",
-        "is_damage_target": true,
+        "role": "repair",
+        "semantic_role": "repair",
+        "training_role": "context",
+        "status": "stable",
+        "is_damage_target": false,
         "aliases": [
-          "sealed",
-          "sealed_crack"
+          "Sealed Crack",
+          "sealed"
         ],
         "source_labels": [
           "sealed"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
+        "description": "Crack that has been filled or sealed as a maintenance treatment. Treated as repair context rather than open damage. Used when the source does not give the crack type.",
         "resolved_attributes": {
           "treatment_state": "sealed"
-        },
-        "description": "Crack filled or sealed as a maintenance treatment, still counted as crack distress. Used when the source does not give the crack type."
+        }
       },
       {
         "canonical_name": "crack.transverse",
@@ -271,16 +286,15 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "transverse",
-          "Transverse crack",
-          "Transvers Crack"
+          "Transverse Crack",
+          "transverse"
         ],
         "source_labels": [
           "transverse"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Crack running roughly perpendicular to the road centreline."
       }
