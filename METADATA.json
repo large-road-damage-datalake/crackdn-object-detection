@@ -18,7 +18,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v1"
+    "label_taxonomy_version": "road_damage_v2"
   },
   "imaging_setup": {
     "camera": "Vehicle-mounted automatic data collection system",
@@ -206,7 +206,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -222,15 +222,14 @@
         "aliases": [
           "longitudinal",
           "Longitudinal crack",
-          "Lane Longitudinal Crack",
-          "Sealed Longitudinal Crack"
+          "Lane Longitudinal Crack"
         ],
         "source_labels": [
           "longitudinal"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -252,7 +251,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high",
         "resolved_attributes": {
           "treatment_state": "sealed"
@@ -271,16 +270,14 @@
         "aliases": [
           "transverse",
           "Transverse crack",
-          "Transvers Crack",
-          "Sealed Transvers Cracks",
-          "Sealed Transverse Crack"
+          "Transvers Crack"
         ],
         "source_labels": [
           "transverse"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       }
     ],
