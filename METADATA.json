@@ -207,7 +207,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Interconnected cracks forming small polygonal pieces like alligator skin, usually from fatigue under repeated wheel loads."
       },
       {
         "canonical_name": "crack.longitudinal",
@@ -230,7 +231,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Crack running roughly parallel to the road centreline."
       },
       {
         "canonical_name": "crack.sealed",
@@ -255,7 +257,8 @@
         "mapping_confidence": "high",
         "resolved_attributes": {
           "treatment_state": "sealed"
-        }
+        },
+        "description": "Crack filled or sealed as a maintenance treatment, still counted as crack distress. Used when the source does not give the crack type."
       },
       {
         "canonical_name": "crack.transverse",
@@ -278,7 +281,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Crack running roughly perpendicular to the road centreline."
       }
     ],
     "damage_types": [
