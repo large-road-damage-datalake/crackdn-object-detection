@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_sealed.jpg",
-      "source": "D:/PhD/Datasets/object_detection/CrackDN/Multiple classes/images\\020251.jpg",
+      "source": "020251.jpg",
       "classes": [
         "sealed"
       ],
@@ -24,7 +24,7 @@
     },
     {
       "file": "sample_02_c1_longitudinal.jpg",
-      "source": "D:/PhD/Datasets/object_detection/CrackDN/Multiple classes/images\\001755.jpg",
+      "source": "001755.jpg",
       "classes": [
         "longitudinal"
       ],
@@ -46,7 +46,7 @@
     },
     {
       "file": "sample_03_c1_transverse.jpg",
-      "source": "D:/PhD/Datasets/object_detection/CrackDN/Multiple classes/images\\000240.jpg",
+      "source": "000240.jpg",
       "classes": [
         "transverse"
       ],
@@ -68,7 +68,7 @@
     },
     {
       "file": "sample_04_c1_alligator.jpg",
-      "source": "D:/PhD/Datasets/object_detection/CrackDN/Multiple classes/images\\091002717-006314-006314_266.JPG",
+      "source": "091002717-006314-006314_266.JPG",
       "classes": [
         "alligator"
       ],
@@ -90,7 +90,7 @@
     },
     {
       "file": "sample_05_c1_transverse.jpg",
-      "source": "D:/PhD/Datasets/object_detection/CrackDN/Multiple classes/images\\000702.jpg",
+      "source": "000702.jpg",
       "classes": [
         "transverse"
       ],
@@ -112,7 +112,7 @@
     },
     {
       "file": "sample_06_c2_longitudinal-transverse.jpg",
-      "source": "D:/PhD/Datasets/object_detection/CrackDN/Multiple classes/images\\001515.jpg",
+      "source": "001515.jpg",
       "classes": [
         "longitudinal",
         "transverse"
@@ -135,7 +135,7 @@
     },
     {
       "file": "sample_07_c1_transverse.jpg",
-      "source": "D:/PhD/Datasets/object_detection/CrackDN/Multiple classes/images\\092916131-004377-004377_37.JPG",
+      "source": "092916131-004377-004377_37.JPG",
       "classes": [
         "transverse"
       ],
@@ -157,7 +157,7 @@
     },
     {
       "file": "sample_08_c1_transverse.jpg",
-      "source": "D:/PhD/Datasets/object_detection/CrackDN/Multiple classes/images\\165901228-006172-006172_5.JPG",
+      "source": "165901228-006172-006172_5.JPG",
       "classes": [
         "transverse"
       ],
@@ -179,7 +179,7 @@
     },
     {
       "file": "sample_09_c1_longitudinal.jpg",
-      "source": "D:/PhD/Datasets/object_detection/CrackDN/Multiple classes/images\\001894.jpg",
+      "source": "001894.jpg",
       "classes": [
         "longitudinal"
       ],
@@ -201,7 +201,7 @@
     },
     {
       "file": "sample_10_c1_sealed.jpg",
-      "source": "D:/PhD/Datasets/object_detection/CrackDN/Multiple classes/images\\020271.jpg",
+      "source": "020271.jpg",
       "classes": [
         "sealed"
       ],
